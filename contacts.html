@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ville Heikkiniemi">
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <title>Contacts | Centria Edu</title>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    centria <span>edu</span>
+                </div>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#topics">Topics</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contacts.html" aria-current="page">Contacts</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="label">Basics of Web Development</span>
+                    <h1>Get in touch</h1>
+                    <p>Complete the form below and let us know how we can help. Fields marked “required” must be filled in.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="topics" id="contacts">
+            <div class="container">
+                <h2 class="entries-heading">Contact entries</h2>
+                <div class="table-scroll">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col" data-field="name">Name</th>
+                                <th scope="col" data-field="email">Email</th>
+                                <th scope="col" data-field="telephone">Telephone</th>
+                                <th scope="col" data-field="subject">Subject</th>
+                                <th scope="col" data-field="contactmethod">Preferred contact method</th>
+                                <th scope="col" data-field="message">Message</th>
+                                <th scope="col" data-field="source">Source</th>
+                                <th scope="col" data-field="submittedAt">Submitted at (UTC)</th>
+                            </tr>
+                        </thead>
+                        <tbody id="table-rows"></tbody>
+                    </table>
+                </div>
+                <p id="table-status" role="status"></p>
+                <div class="contacts-actions">
+                    <a class="button" href="contact.html">Send another message</a>
+                    <button class="button form-submit clear-table" id="clear-table" type="button">Clear Table</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="about">
+        <div class="container">
+            <p>&copy; Shahrooz Haider 2026 Centria Edu</p>
+        </div>
+    </footer>
+</body>
+</html>
